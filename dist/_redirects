@@ -1,0 +1,3 @@
+/an/*  https://www.assemblee-nationale.fr/:splat  200
+/senat/*  https://data.senat.fr/:splat  200
+/senat-html/*  https://www.senat.fr/:splat  200

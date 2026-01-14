@@ -1,0 +1,5 @@
+[[redirects]]
+  from = "/an/*"
+  to = "https://www.assemblee-nationale.fr/:splat"
+  status = 200
+  force = true
